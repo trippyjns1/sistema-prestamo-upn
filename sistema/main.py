@@ -1,9 +1,4 @@
-# ============================================================
-#  SISTEMA DE PRÉSTAMO DE LIBROS - BIBLIOTECA UPN
-#  Curso: Fundamentos de Programación (CIIN1205P) - Equipo 4
-#  Versión: 2.0.0
-#  main.py: menu principal (formulario de consola)
-# ============================================================
+
 
 from gestion import SistemaPrestamos, DIAS_MAXIMOS
 from utilidades import (leer_entero, leer_codigo, leer_texto, confirmar,

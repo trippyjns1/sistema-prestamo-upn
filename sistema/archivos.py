@@ -1,6 +1,4 @@
-# ARCHIVOS: funciones para guardar y leer datos en archivos de texto (.txt)
-# Cada linea del archivo es un registro y los datos se separan con ;
-# Ejemplo de una linea de libros.txt:  LIB001;Fundamentos de Programación;Luis Joyanes;True;2
+
 
 import os
 
