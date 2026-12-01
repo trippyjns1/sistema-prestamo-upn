@@ -1,6 +1,6 @@
-# UTILIDADES: funciones reutilizables para pedir y validar datos
-# Se usan desde el menu (main.py) en muchas opciones distintas
+#validar los datos
 
+# Funciones para validar datos ingresados por el usuario
 
 def leer_entero(mensaje, minimo, maximo=None):
     # Pide un numero entero y no deja avanzar hasta que sea valido

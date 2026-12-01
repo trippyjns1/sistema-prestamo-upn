@@ -1,10 +1,9 @@
-# ENTIDADES: clases que representan los datos del sistema
-# Cada clase tiene sus atributos (propiedades) y sus metodos
 
-
+# Tiene sus propiedades: codigo, titulo, autor, si esta disponible y veces que se prestó
 class Libro:
     # Representa un libro de la biblioteca
 
+    # Constructor
     def __init__(self, codigo, titulo, autor, disponible=True, veces_prestado=0):
         self.codigo = codigo
         self.titulo = titulo
@@ -13,12 +12,12 @@ class Libro:
         self.veces_prestado = veces_prestado
 
     def prestar(self):
-        # Marca el libro como prestado y suma una vez mas a su contador
+        # Marca el libro como prestado y suma uno al contador
         self.disponible = False
         self.veces_prestado = self.veces_prestado + 1
 
     def devolver(self):
-        # El libro vuelve a estar disponible
+        # Lo vuelve a poner disponible
         self.disponible = True
 
     def estado(self):
@@ -50,7 +49,7 @@ class Estudiante:
 
 
 class Prestamo:
-    # Representa un prestamo de un libro a un estudiante
+    # Guarda el numero de operacion, codigos, dias y estado
 
     def __init__(self, id_prestamo, codigo_estudiante, codigo_libro, dias, estado="Activo"):
         self.id_prestamo = id_prestamo
